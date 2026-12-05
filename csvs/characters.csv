@@ -1,0 +1,1343 @@
+character_id,play_id,character_sex,character_name
+,1,male,All
+,1,male,Bottom
+,1,male,Cobweb
+,1,male,Demetrius
+,1,male,Egeus
+,1,female,Fairy
+,1,male,Flute
+,1,female,Helena
+,1,female,Hermia
+,1,male,Hernia
+,1,female,Hippolyta
+,1,male,Lion
+,1,male,Lysander
+,1,male,Moonshine
+,1,male,Moth
+,1,male,Mustardseed
+,1,male,Oberon
+,1,female,Peaseblossom
+,1,male,Philostrate
+,1,male,Prologue
+,1,female,Puck
+,1,male,Pyramus
+,1,male,Quince
+,1,male,Snout
+,1,male,Snug
+,1,male,Starveling
+,1,male,Theseus
+,1,female,Thisbe
+,1,female,Titania
+,1,male,Wall
+,2,male,All
+,2,male,Bertram
+,2,male,Both
+,2,male,Clown
+,2,female,Countess
+,2,female,Diana
+,2,male,Duke
+,2,male,First Gentleman
+,2,male,First Lord
+,2,male,First Soldier
+,2,male,Fourth Lord
+,2,male,Gentleman
+,2,female,Helena
+,2,male,King
+,2,male,Lafeu
+,2,female,Mariana
+,2,male,Page
+,2,male,Parolles
+,2,male,Second Gentleman
+,2,male,Second Lord
+,2,male,Second Soldier
+,2,male,Servant
+,2,male,Steward
+,2,female,Widow
+,3,male,Agrippa
+,3,male,Alexas
+,3,male,All
+,3,male,Attendant
+,3,male,Attendants
+,3,male,Canidius
+,3,male,Captain
+,3,female,Charmian
+,3,female,Cleopatra
+,3,male,Clown
+,3,male,Demetrius
+,3,male,Dercetas
+,3,male,Diomedes
+,3,male,Dolabella
+,3,male,Domitius Enobarbus
+,3,male,Egyptian
+,3,male,Eros
+,3,male,Euphronius
+,3,male,First Attendant
+,3,male,First Guard
+,3,male,First Servant
+,3,male,First Soldier
+,3,male,Fourth Soldier
+,3,male,Gallus
+,3,male,Guard
+,3,female,Iras
+,3,male,Lepidus
+,3,male,Mardian
+,3,male,Mark Antony
+,3,male,Mecaenas
+,3,male,Menas
+,3,male,Menecrates
+,3,male,Messenger
+,3,female,Octavia
+,3,male,Octavius Caesar
+,3,male,Philo
+,3,male,Pompey
+,3,male,Proculeius
+,3,male,Scarus
+,3,male,Second Attendant
+,3,male,Second Guard
+,3,male,Second Messenger
+,3,male,Second Servant
+,3,male,Second Soldier
+,3,male,Seleucus
+,3,male,Silius
+,3,male,Soldier
+,3,male,Soothsayer
+,3,male,Taurus
+,3,male,Third Guard
+,3,male,Third Soldier
+,3,male,Thyreus
+,3,male,Varrius
+,3,male,Ventidius
+,4,male,A Lord
+,4,male,Adam
+,4,male,Amiens
+,4,female,Audrey
+,4,female,Celia
+,4,male,Charles
+,4,male,Corin
+,4,male,Dennis
+,4,male,Duke Frederick
+,4,male,Duke Senior
+,4,male,First Lord
+,4,male,First Page
+,4,male,Forester
+,4,male,Hymen
+,4,male,Jaques
+,4,male,Jaques De Boys
+,4,male,Le Beau
+,4,male,Oliver
+,4,male,Orlando
+,4,female,Phebe
+,4,female,Rosalind
+,4,male,Second Lord
+,4,male,Second Page
+,4,male,Silvius
+,4,male,Sir Oliver Martext
+,4,male,Touchstone
+,4,male,William
+,5,male,A Patrician
+,5,male,Aedile
+,5,male,All
+,5,male,All Citizens
+,5,male,All Conspirators
+,5,male,All The Lords
+,5,male,All The People
+,5,male,Aufidius
+,5,male,Both
+,5,male,Both Citizens
+,5,male,Both Tribunes
+,5,male,Brutus
+,5,male,Citizen
+,5,male,Citizens
+,5,male,Cominius
+,5,male,Coriolanus
+,5,male,Fifth Citizen
+,5,male,First Citizen
+,5,male,First Conspirator
+,5,male,First Lord
+,5,male,First Officer
+,5,male,First Roman
+,5,male,First Senator
+,5,male,First Servingman
+,5,male,First Soldier
+,5,male,Fourth Citizen
+,5,female,Gentlewoman
+,5,male,Herald
+,5,male,Lartius
+,5,male,Lieutenant
+,5,male,Lords
+,5,male,Marcius
+,5,male,Menenius
+,5,male,Messenger
+,5,male,Officer
+,5,male,Roman
+,5,male,Second Citizen
+,5,male,Second Conspirator
+,5,male,Second Lord
+,5,male,Second Messenger
+,5,male,Second Officer
+,5,male,Second Patrician
+,5,male,Second Roman
+,5,male,Second Senator
+,5,male,Second Servingman
+,5,male,Second Soldier
+,5,male,Senators
+,5,male,Seventh Citizen
+,5,male,Sicinius
+,5,male,Sixth Citizen
+,5,male,Third Citizen
+,5,male,Third Conspirator
+,5,male,Third Lord
+,5,male,Third Roman
+,5,male,Third Servingman
+,5,male,Titus
+,5,female,Valeria
+,5,female,Virgilia
+,5,male,Volsce
+,5,female,Volumnia
+,5,male,Young Marcius
+,6,male,All
+,6,male,Arviragus
+,6,male,Attendant
+,6,male,Belarius
+,6,male,Caius Lucius
+,6,male,Captain
+,6,male,Cloten
+,6,male,Cornelius
+,6,female,Cymbeline
+,6,male,First Brother
+,6,male,First Captain
+,6,male,First Gaoler
+,6,male,First Gentleman
+,6,female,First Lady
+,6,male,First Lord
+,6,male,First Senator
+,6,male,First Tribune
+,6,male,Frenchman
+,6,male,Guiderius
+,6,male,Iachimo
+,6,female,Imogen
+,6,male,Jupiter
+,6,female,Lady
+,6,male,Lord
+,6,male,Lords
+,6,male,Messenger
+,6,female,Mother
+,6,male,Philario
+,6,male,Pisanio
+,6,male,Posthumus Leonatus
+,6,female,Queen
+,6,male,Scene Iii
+,6,male,Second Brother
+,6,male,Second Captain
+,6,male,Second Gaoler
+,6,male,Second Gentleman
+,6,male,Second Lord
+,6,male,Second Senator
+,6,male,Sicilius Leonatus
+,6,male,Soothsayer
+,7,male,All
+,7,male,Bernardo
+,7,male,Captain
+,7,male,Cornelius
+,7,male,Danes
+,7,male,First Ambassador
+,7,male,First Clown
+,7,male,First Player
+,7,male,First Priest
+,7,male,First Sailor
+,7,male,Francisco
+,7,male,Gentleman
+,7,male,Ghost
+,7,male,Guildenstern
+,7,male,Guildenstern:
+,7,male,Hamlet
+,7,male,Horatio
+,7,male,King Claudius
+,7,male,Laertes
+,7,male,Lord
+,7,male,Lord Polonius
+,7,male,Lucianus
+,7,male,Marcellus
+,7,male,Messenger
+,7,female,Ophelia
+,7,male,Osric
+,7,male,Player King
+,7,female,Player Queen
+,7,male,Prince Fortinbras
+,7,male,Prologue
+,7,female,Queen Gertrude
+,7,male,Reynaldo
+,7,male,Rosencrantz
+,7,male,Rosencrantz:
+,7,male,Second Clown
+,7,male,Servant
+,7,male,Voltimand
+,8,male,Archbishop Of York
+,8,male,Bardolph
+,8,male,Carrier
+,8,male,Chamberlain
+,8,male,Earl Of Douglas
+,8,male,Earl Of Worcester
+,8,male,Falstaff
+,8,male,First Carrier
+,8,male,First Traveller
+,8,male,Francis
+,8,male,Gadshill
+,8,male,Glendower
+,8,female,Hostess
+,8,male,Hotspur
+,8,male,King Henry Iv
+,8,female,Lady Percy
+,8,male,Lancaster
+,8,male,Messenger
+,8,male,Mortimer
+,8,male,Northumberland
+,8,male,Ostler
+,8,male,Peto
+,8,male,Poins
+,8,male,Prince Henry
+,8,male,Scene Iii
+,8,male,Second Carrier
+,8,male,Servant
+,8,male,Sheriff
+,8,male,Sir Michael
+,8,male,Sir Walter Blunt
+,8,male,Thieves
+,8,male,Travellers
+,8,male,Vernon
+,8,male,Vintner
+,8,male,Westmoreland
+,8,male,Worcester
+,9,male,Archbishop Of York
+,9,male,Bardolph
+,9,male,Bullcalf
+,9,male,Clarence
+,9,male,Colevile
+,9,male,Davy
+,9,female,Doll Tearsheet
+,9,male,Falstaff
+,9,male,Fang
+,9,male,Feeble
+,9,male,First Beadle
+,9,male,First Drawer
+,9,male,First Groom
+,9,male,Gloucester
+,9,male,Gower
+,9,male,Harcourt
+,9,male,Hastings
+,9,male,King Henry Iv
+,9,male,King Henry V
+,9,female,Lady Percy
+,9,male,Lancaster
+,9,male,Lord Bardolph
+,9,male,Messenger
+,9,female,Mistress Quickly
+,9,male,Morton
+,9,male,Mouldy
+,9,male,Mowbray
+,9,male,Northumberland
+,9,male,Page
+,9,male,Peto
+,9,male,Pistol
+,9,male,Poins
+,9,male,Porter
+,9,male,Prince Henry
+,9,male,Princes
+,9,male,Rumour
+,9,male,Second Drawer
+,9,male,Second Groom
+,9,male,Servant
+,9,male,Shadow
+,9,male,Shallow
+,9,male,Silence
+,9,male,Snare
+,9,male,Travers
+,9,male,Wart
+,9,male,Warwick
+,9,male,Westmoreland
+,10,female,Alice
+,10,male,All
+,10,male,Bardolph
+,10,male,Bates
+,10,male,Bedford
+,10,male,Bourbon
+,10,male,Boy
+,10,male,Burgundy
+,10,male,Cambridge
+,10,male,Canterbury
+,10,male,Chorus
+,10,male,Constable
+,10,male,Court
+,10,male,Dauphin
+,10,male,Ely
+,10,male,Erpingham
+,10,male,Exeter
+,10,male,First Ambassador
+,10,male,Fluellen
+,10,male,French King
+,10,male,French Soldier
+,10,male,Gloucester
+,10,male,Governor
+,10,male,Gower
+,10,male,Grandpre
+,10,male,Grey
+,10,male,Herald
+,10,female,Hostess
+,10,male,Jamy
+,10,female,Katharine
+,10,male,King Henry V
+,10,male,King Of France
+,10,male,Macmorris
+,10,male,Messenger
+,10,male,Montjoy
+,10,male,Nym
+,10,male,Orleans
+,10,male,Pistol
+,10,female,Queen Isabel
+,10,male,Rambures
+,10,male,Salisbury
+,10,male,Scroop
+,10,male,Warwick
+,10,male,Westmoreland
+,10,male,Williams
+,10,male,York
+,11,male,Alencon
+,11,male,All
+,11,male,Basset
+,11,male,Bastard Of Orleans
+,11,male,Bedford
+,11,male,Boy
+,11,male,Burgundy
+,11,male,Captain
+,11,male,Charles
+,11,male,Exeter
+,11,male,Fastolfe
+,11,male,First Gaoler
+,11,male,First Sentinel
+,11,male,First Soldier
+,11,male,First Warder
+,11,male,Gargrave
+,11,male,General
+,11,male,Glansdale
+,11,male,Gloucester
+,11,female,Joan La Pucelle
+,11,male,John Talbot
+,11,male,King Henry Vi
+,11,male,Lawyer
+,11,male,Legate
+,11,male,Lucy
+,11,female,Margaret
+,11,male,Mayor
+,11,male,Messenger
+,11,male,Mortimer
+,11,male,Of Auvergne
+,11,male,Of Winchester
+,11,male,Officer
+,11,male,Plantagenet
+,11,male,Porter
+,11,male,Reignier
+,11,male,Salisbury
+,11,male,Scout
+,11,male,Second Warder
+,11,male,Sentinels
+,11,male,Sergeant
+,11,male,Servant
+,11,male,Shepherd
+,11,male,Soldier
+,11,male,Somerset
+,11,male,Su Ffolk
+,11,male,Suffolk
+,11,male,Talbot
+,11,male,Vernon
+,11,male,Warwick
+,11,male,Watch
+,11,male,Woodvile
+,11,male,York
+,12,male,All
+,12,male,Beadle
+,12,male,Bevis
+,12,male,Bolingbroke
+,12,male,Both
+,12,male,Buckingham
+,12,male,Cade
+,12,male,Captain
+,12,male,Cardinal
+,12,male,Clerk
+,12,male,Clifford
+,12,male,Commons
+,12,male,Dick
+,12,female,Duchess
+,12,male,Edward
+,12,male,First Citizen
+,12,male,First Gentleman
+,12,male,First Murder
+,12,male,First Murderer
+,12,male,First Neighbour
+,12,male,First Petitioner
+,12,male,Gloucester
+,12,male,Herald
+,12,male,Holland
+,12,male,Horner
+,12,male,Hume
+,12,male,Iden
+,12,male,King Henry Vi
+,12,female,Margaret Jourdain
+,12,male,Master
+,12,male,Mayor
+,12,male,Messenger
+,12,male,Michael
+,12,male,Peter
+,12,male,Post
+,12,female,Queen Margaret
+,12,male,Richard
+,12,male,Salisbury
+,12,male,Say
+,12,male,Scales
+,12,male,Second Gentleman
+,12,male,Second Murderer
+,12,male,Second Neighbour
+,12,male,Second Petitioner
+,12,male,Servant
+,12,male,Servants
+,12,male,Sheriff
+,12,male,Simpcox
+,12,male,Sir Humphrey
+,12,male,Smith
+,12,male,Soldier
+,12,male,Somerset
+,12,female,Spirit
+,12,male,Stanley
+,12,male,Suffolk
+,12,male,Third Neighbour
+,12,male,Townsman
+,12,male,Vaux
+,12,male,Warwick
+,12,male,Whitmore
+,12,female,Wife
+,12,male,William Stafford
+,12,male,York
+,12,male,Young Clifford
+,13,male,All
+,13,female,Bona
+,13,male,Clarence
+,13,male,Clifford
+,13,male,Edward
+,13,male,Exeter
+,13,male,Father
+,13,male,First Keeper
+,13,male,First Messenger
+,13,male,First Watchman
+,13,male,George
+,13,male,Gloucester
+,13,male,Hastings
+,13,male,Huntsman
+,13,male,John Mortimer
+,13,male,King Edward Iv
+,13,male,King Henry Vi
+,13,male,King Lewis Xi
+,13,female,Lady Grey
+,13,male,Lieutenant
+,13,male,Mayor
+,13,male,Messenger
+,13,male,Montague
+,13,male,Nobleman
+,13,male,Norfolk
+,13,male,Northumberland
+,13,male,Oxford
+,13,male,Post
+,13,male,Prince
+,13,male,Prince Edward
+,13,female,Queen Elizabeth
+,13,female,Queen Margaret
+,13,male,Richard
+,13,male,Rivers
+,13,male,Rutland
+,13,male,Second Keeper
+,13,male,Second Messenger
+,13,male,Second Watchman
+,13,male,Soldier
+,13,male,Somerset
+,13,male,Son
+,13,male,Third Watchman
+,13,male,Tutor
+,13,male,Warwick
+,13,male,Westmoreland
+,13,male,York
+,14,male,Abergavenny
+,14,male,All
+,14,female,Anne
+,14,male,Both
+,14,male,Boy
+,14,male,Brandon
+,14,male,Buckingham
+,14,male,Capucius
+,14,male,Cardinal Campeius
+,14,male,Cardinal Wolsey
+,14,male,Chamberlain
+,14,male,Chancellor
+,14,male,Cranmer
+,14,male,Crier
+,14,male,Cromwell
+,14,male,Denny
+,14,male,Doctor Butts
+,14,male,First Gentleman
+,14,male,First Secretary
+,14,male,Gardiner
+,14,male,Garter
+,14,male,Gentleman
+,14,male,Griffith
+,14,male,Guildford
+,14,female,Katharine
+,14,male,Keeper
+,14,male,King Henry Viii
+,14,male,Lincoln
+,14,male,Lovell
+,14,male,Man
+,14,male,Messenger
+,14,male,Norfolk
+,14,female,Old Lady
+,14,female,Patience
+,14,male,Porter
+,14,female,Queen Katharine
+,14,male,Sands
+,14,male,Scribe
+,14,male,Second Gentleman
+,14,male,Sergeant
+,14,male,Servant
+,14,male,Suffolk
+,14,male,Surrey
+,14,male,Surveyor
+,14,male,Third Gentleman
+,14,male,Vaux
+,15,male,All
+,15,male,Antony
+,15,male,Artemidorus
+,15,male,Brutus
+,15,male,Caesar
+,15,female,Calpurnia
+,15,male,Casca
+,15,male,Cassius
+,15,male,Cato
+,15,male,Cicero
+,15,male,Cinna
+,15,male,Cinna The Poet
+,15,male,Citizens
+,15,male,Claudius
+,15,male,Clitus
+,15,male,Dardanius
+,15,male,Decius Brutus
+,15,male,First Citizen
+,15,male,First Commoner
+,15,male,First Soldier
+,15,male,Flavius
+,15,male,Fourth Citizen
+,15,male,Ghost
+,15,male,Lepidus
+,15,male,Ligarius
+,15,male,Lucilius
+,15,male,Lucius
+,15,male,Marullus
+,15,male,Messala
+,15,male,Messenger
+,15,male,Metellus Cimber
+,15,male,Octavius
+,15,male,Pindarus
+,15,male,Poet
+,15,male,Popilius
+,15,female,Portia
+,15,male,Publius
+,15,male,Second Citizen
+,15,male,Second Commoner
+,15,male,Second Soldier
+,15,male,Servant
+,15,male,Several Citizens
+,15,male,Soothsayer
+,15,male,Strato
+,15,male,Third Citizen
+,15,male,Third Soldier
+,15,male,This Way Will I
+,15,male,Titinius
+,15,male,Trebonius
+,15,male,Varro
+,15,male,Volumnius
+,16,male,Arthur
+,16,male,Austria
+,16,male,Bastard
+,16,male,Bigot
+,16,female,Blanch
+,16,male,Cardinal Pandulph
+,16,male,Chatillon
+,16,female,Constance
+,16,male,Elinor
+,16,male,English Herald
+,16,male,Essex
+,16,male,First Citizen
+,16,male,First Executioner
+,16,male,French Herald
+,16,male,Gurney
+,16,male,Hubert
+,16,male,King John
+,16,male,King Philip
+,16,female,Lady Faulconbridge
+,16,male,Lewis
+,16,male,Melun
+,16,male,Messenger
+,16,male,Pembroke
+,16,male,Peter
+,16,male,Prince Henry
+,16,female,Queen Elinor
+,16,male,Robert
+,16,male,Salisbury
+,17,male,Albany
+,17,male,Burgundy
+,17,male,Captain
+,17,female,Cordelia
+,17,male,Cornwall
+,17,male,Curan
+,17,male,Doctor
+,17,male,Edgar
+,17,male,Edmund
+,17,male,First Servant
+,17,male,Fool
+,17,male,Gentleman
+,17,male,Gloucester
+,17,female,Goneril
+,17,male,Herald
+,17,male,Kent
+,17,male,King Lear
+,17,male,King Of France
+,17,male,Knight
+,17,male,Lear
+,17,male,Messenger
+,17,male,Old Man
+,17,male,Oswald
+,17,female,Regan
+,17,male,Second Servant
+,17,male,Third Servant
+,18,male,Adriano De Armado
+,18,male,Armado
+,18,male,Biron
+,18,male,Boyet
+,18,male,Costard
+,18,male,Dull
+,18,male,Dumain
+,18,male,Ferdinand
+,18,male,First Lord
+,18,male,Forester
+,18,male,Here Stand I
+,18,male,Holofernes
+,18,female,Jaquenetta
+,18,female,Katharine
+,18,male,Longaville
+,18,female,Maria
+,18,male,Mercade
+,18,male,Moth
+,18,female,Princess
+,18,female,Rosaline
+,18,male,Sir Nathaniel
+,19,male,All
+,19,male,Angus
+,19,male,Attendant
+,19,male,Banquo
+,19,male,Both Murderers
+,19,male,Caithness
+,19,male,Doctor
+,19,male,Donalbain
+,19,male,Duncan
+,19,male,First Apparition
+,19,male,First Murderer
+,19,female,First Witch
+,19,male,Fleance
+,19,female,Gentlewoman
+,19,female,Hecate
+,19,female,Lady Macbeth
+,19,female,Lady Macduff
+,19,male,Lennox
+,19,male,Lord
+,19,male,Lords
+,19,male,Macbeth
+,19,male,Macduff
+,19,male,Malcolm
+,19,male,Menteith
+,19,male,Messenger
+,19,male,Old Man
+,19,male,Porter
+,19,male,Ross
+,19,male,Second Apparition
+,19,male,Second Murderer
+,19,female,Second Witch
+,19,male,Sergeant
+,19,male,Servant
+,19,male,Seyton
+,19,male,Siward
+,19,male,Soldiers
+,19,male,Son
+,19,male,Third Apparition
+,19,male,Third Murderer
+,19,female,Third Witch
+,19,male,Young Siward
+,20,male,Abhorson
+,20,male,Angelo
+,20,male,As Long As You Or I
+,20,male,Barnardine
+,20,male,Claudio
+,20,male,Duke
+,20,male,Duke Vincentio
+,20,male,Elbow
+,20,male,Escalus
+,20,male,First Gentleman
+,20,female,Francisca
+,20,male,Friar Peter
+,20,male,Friar Thomas
+,20,male,Froth
+,20,female,Isabella
+,20,female,Juliet
+,20,male,Justice
+,20,male,Lucio
+,20,female,Mariana
+,20,male,Messenger
+,20,female,Mistress Overdone
+,20,male,Pompey
+,20,male,Pomphey
+,20,male,Provost
+,20,male,Second Gentleman
+,20,male,Servant
+,21,male,Antonio
+,21,male,Balthasar
+,21,female,Beatrice
+,21,male,Benedick
+,21,male,Borachio
+,21,male,Boy
+,21,male,Claudio
+,21,male,Conrade
+,21,male,Dogberry
+,21,male,Don John
+,21,male,Don Pedro
+,21,male,First Watchman
+,21,male,Friar Francis
+,21,female,Hero
+,21,male,Leonato
+,21,male,Lord
+,21,female,Margaret
+,21,male,Messenger
+,21,male,Second Watchman
+,21,male,Sexton
+,21,female,Ursula
+,21,male,Verges
+,21,male,Watchman
+,22,male,All
+,22,female,Bianca
+,22,male,Brabantio
+,22,male,Cassio
+,22,male,Clown
+,22,female,Desdemona
+,22,male,Duke Of Venice
+,22,female,Emilia
+,22,male,First Gentleman
+,22,male,First Musician
+,22,male,First Officer
+,22,male,First Senator
+,22,male,Fourth Gentleman
+,22,male,Gentleman
+,22,male,Gratiano
+,22,male,Herald
+,22,male,Iago
+,22,male,Lodovico
+,22,male,Messenger
+,22,male,Montano
+,22,male,Othello
+,22,male,Roderigo
+,22,male,Sailor
+,22,male,Second Gentleman
+,22,male,Second Gentlemen
+,22,male,Second Senator
+,22,male,Senator
+,22,male,Third Gentleman
+,23,male,All
+,23,male,Antiochus
+,23,female,Bawd
+,23,male,Both
+,23,male,Boult
+,23,male,Cerimon
+,23,male,Cleon
+,23,female,Daughter
+,23,female,Diana
+,23,female,Dionyza
+,23,male,Escanes
+,23,male,First Fisherman
+,23,male,First Gentleman
+,23,male,First Knight
+,23,male,First Lord
+,23,male,First Pirate
+,23,male,First Sailor
+,23,male,First Servant
+,23,male,Gower
+,23,male,Helicanus
+,23,male,Knights
+,23,male,Leonine
+,23,male,Lord
+,23,female,Lychorida
+,23,male,Lysimachus
+,23,female,Marina
+,23,male,Marshal
+,23,male,Messenger
+,23,male,Pandar
+,23,male,Pericles
+,23,male,Philemon
+,23,male,Second Fisherman
+,23,male,Second Gentleman
+,23,male,Second Knight
+,23,male,Second Lord
+,23,male,Second Pirate
+,23,male,Second Sailor
+,23,male,Servant
+,23,male,Simonides
+,23,female,Thaisa
+,23,male,Thaliard
+,23,male,Third Fisherman
+,23,male,Third Knight
+,23,male,Third Lord
+,23,male,Third Pirate
+,23,male,Tyrian Sailor
+,24,male,Abbot
+,24,male,All
+,24,male,Bagot
+,24,male,Bishop Of Carlisle
+,24,male,Bushy
+,24,male,Captain
+,24,female,Duchess
+,24,male,Duchess Of York
+,24,male,Duke Of Aumerle
+,24,male,Duke Of Surrey
+,24,male,Duke Of York
+,24,male,Earl Of Salisbury
+,24,male,Exton
+,24,male,First Herald
+,24,male,Gardener
+,24,male,Green
+,24,male,Groom
+,24,male,Henry Bolingbroke
+,24,male,Henry Percy
+,24,male,John Of Gaunt
+,24,male,Keeper
+,24,male,King Richard Ii
+,24,female,Lady
+,24,male,Lord
+,24,male,Lord Berkeley
+,24,male,Lord Fitzwater
+,24,male,Lord Marshal
+,24,male,Lord Ross
+,24,male,Lord Willoughby
+,24,male,Northumberland
+,24,female,Queen
+,24,male,Second Herald
+,24,male,Servant
+,24,male,Sir Stephen Scroop
+,24,male,Thomas Mowbray
+,25,male,All
+,25,male,Another
+,25,male,Archbishop Of York
+,25,male,Bishop Of Ely
+,25,male,Blunt
+,25,male,Both
+,25,male,Boy
+,25,male,Brakenbury
+,25,male,Buckingham
+,25,male,Cardinal
+,25,male,Catesby
+,25,male,Children
+,25,male,Christopher
+,25,male,Citizens
+,25,male,Clarence
+,25,male,Derby
+,25,male,Dorset
+,25,male,Duchess Of York
+,25,male,First Citizen
+,25,male,First Murderer
+,25,male,Fourth Messenger
+,25,male,Gentleman
+,25,male,Gentlemen
+,25,male,Ghost Of Clarence
+,25,male,Ghost Of Grey
+,25,male,Ghost Of Hastings
+,25,male,Ghost Of Lady Anne
+,25,male,Ghost Of Rivers
+,25,male,Ghost Of Vaughan
+,25,female,Girl
+,25,male,Gloucester
+,25,male,Grey
+,25,male,Hastings
+,25,male,Herbert
+,25,male,King Edward Iv
+,25,male,King Richard Iii
+,25,female,Lady Anne
+,25,male,Lord Mayor
+,25,male,Lord Stanley
+,25,male,Lords
+,25,male,Lovel
+,25,male,Messenger
+,25,male,Norfolk
+,25,male,Of Buckingham
+,25,male,Of King Henry Vi
+,25,male,Of Prince Edward
+,25,male,Of Young Princes
+,25,male,Oxford
+,25,male,Page
+,25,male,Priest
+,25,male,Prince Edward
+,25,male,Pursuivant
+,25,female,Queen Elizabeth
+,25,female,Queen Margaret
+,25,male,Ratcliff
+,25,male,Richmond
+,25,male,Rivers
+,25,male,Scrivener
+,25,male,Second Citizen
+,25,male,Second Messenger
+,25,male,Second Murderer
+,25,male,Sheriff
+,25,male,Stanley
+,25,male,Surrey
+,25,male,Third Citizen
+,25,male,Third Messenger
+,25,male,Tyrrel
+,25,male,Vaughan
+,25,male,York
+,26,male,Abraham
+,26,male,Apothecary
+,26,male,Balthasar
+,26,male,Benvolio
+,26,male,Capulet
+,26,male,Chorus
+,26,male,First Citizen
+,26,male,First Musician
+,26,male,First Servant
+,26,male,First Watchman
+,26,male,Friar John
+,26,male,Friar Laurence
+,26,male,Gregory
+,26,female,Juliet
+,26,male,Lady  Capulet
+,26,female,Lady Capulet
+,26,female,Lady Montague
+,26,male,Mercutio
+,26,male,Montague
+,26,male,Musician
+,26,female,Nurse
+,26,male,Page
+,26,male,Paris
+,26,male,Peter
+,26,male,Prince
+,26,male,Romeo
+,26,male,Sampson
+,26,male,Second Capulet
+,26,male,Second Musician
+,26,male,Second Servant
+,26,male,Second Watchman
+,26,male,Servant
+,26,male,Third Musician
+,26,male,Third Watchman
+,26,male,Tybalt
+,27,male,A Player
+,27,male,All
+,27,male,Baptista
+,27,female,Bianca
+,27,male,Biondello
+,27,male,Curtis
+,27,male,First Huntsman
+,27,male,First Servant
+,27,male,Gremio
+,27,male,Grumio
+,27,male,Haberdasher
+,27,male,Hortensia
+,27,male,Hortensio
+,27,female,Hostess
+,27,male,Joseph
+,27,female,Katarina
+,27,female,Katharina
+,27,male,Lord
+,27,male,Lucentio
+,27,male,Messenger
+,27,male,Nathaniel
+,27,male,Nicholas
+,27,male,Page
+,27,male,Pedant
+,27,male,Peter
+,27,male,Petruchio
+,27,male,Philip
+,27,male,Players
+,27,male,Second Huntsman
+,27,male,Second Servant
+,27,male,Servant
+,27,male,Sly
+,27,male,Tailor
+,27,male,Third Servant
+,27,male,Tranio
+,27,male,Vincentio
+,27,female,Widow
+,28,male,& C
+,28,male,All
+,28,female,Anne Page
+,28,male,Bardolph
+,28,male,Doctor Caius
+,28,male,Falstaff
+,28,male,Fenton
+,28,male,First Servant
+,28,male,Ford
+,28,male,Host
+,28,female,Mistress Ford
+,28,male,Mistress Page
+,28,female,Mistress Quickly
+,28,male,Nym
+,28,male,Page
+,28,male,Pistol
+,28,male,Robin
+,28,male,Rugby
+,28,male,Second Servant
+,28,male,Servant
+,28,male,Shallow
+,28,male,Simple
+,28,male,Sir Hugh Evans
+,28,male,Slender
+,28,male,William Page
+,29,female,Adriana
+,29,male,Aegeon
+,29,female,Aemelia
+,29,male,Angelo
+,29,male,Antipholus
+,29,male,Balthazar
+,29,female,Courtezan
+,29,male,Dromio Of Ephesus
+,29,male,Dromio Of Syracuse
+,29,male,Duke Solinus
+,29,male,First Merchant
+,29,male,Gaoler
+,29,female,Luce
+,29,female,Luciana
+,29,male,Of Ephesus
+,29,male,Of Syracuse
+,29,male,Officer
+,29,male,Pinch
+,29,male,Second Merchant
+,29,male,Servant
+,30,male,All
+,30,male,Antonio
+,30,male,Arragon
+,30,male,Balthasar
+,30,male,Bassanio
+,30,male,Clerk
+,30,male,Duke
+,30,male,Gobbo
+,30,male,Gratiano
+,30,female,Jessica
+,30,male,Launcelot
+,30,male,Leonardo
+,30,male,Lorenzo
+,30,male,Morocco
+,30,female,Nerissa
+,30,female,Portia
+,30,male,Salanio
+,30,male,Salarino
+,30,male,Salerio
+,30,male,Servant
+,30,male,Shylock
+,30,male,Stephano
+,30,male,Tubal
+,31,male,Adrian
+,31,male,Alonso
+,31,male,Antonio
+,31,female,Ariel
+,31,male,Boatswain
+,31,male,Caliban
+,31,female,Ceres
+,31,male,Ferdinand
+,31,male,Francisco
+,31,male,Gonzalo
+,31,female,Iris
+,31,male,Juno
+,31,male,Mariners
+,31,male,Master
+,31,female,Miranda
+,31,male,Prospero
+,31,male,Sebastian
+,31,male,Stephano
+,31,male,Trinculo
+,32,male,Alcibiades
+,32,male,All
+,32,female,All Ladies
+,32,male,All Lords
+,32,male,All Servants
+,32,male,Apemantus
+,32,male,Banditti
+,32,male,Both
+,32,male,Caphis
+,32,male,Cupid
+,32,male,First Bandit
+,32,female,First Lady
+,32,male,First Lord
+,32,male,First Senator
+,32,male,First Servant
+,32,male,First Stranger
+,32,male,Flaminius
+,32,male,Flavius
+,32,male,Fool
+,32,male,Fourth Lord
+,32,male,Hortensius
+,32,male,Jeweller
+,32,male,Lucilius
+,32,male,Lucullus
+,32,male,Merchant
+,32,male,Messenger
+,32,male,Old Athenian
+,32,male,Page
+,32,male,Painter
+,32,male,Philotus
+,32,female,Phrynia
+,32,male,Poet
+,32,male,Second Bandit
+,32,male,Second Lord
+,32,male,Second Senator
+,32,male,Second Servant
+,32,male,Second Stranger
+,32,male,Sempronius
+,32,male,Senator
+,32,male,Servant
+,32,male,Servants
+,32,male,Servilius
+,32,male,Soldier
+,32,male,Some Others
+,32,male,Some Speak
+,32,male,Third Bandit
+,32,male,Third Lord
+,32,male,Third Senator
+,32,male,Third Servant
+,32,male,Third Stranger
+,32,female,Timandra
+,32,male,Timon
+,32,male,Titus
+,32,male,Ventidius
+,33,male,Aaron
+,33,male,Aemilius
+,33,male,All
+,33,male,All The Goths
+,33,male,Bassianus
+,33,male,Captain
+,33,male,Chiron
+,33,male,Clown
+,33,male,Demetrius
+,33,male,First Goth
+,33,female,Lavinia
+,33,male,Lucius
+,33,male,Marcus
+,33,male,Marcus Andronicus
+,33,male,Martius
+,33,male,Messenger
+,33,male,Mutius
+,33,female,Nurse
+,33,male,Publius
+,33,male,Quintus
+,33,male,Saturninus
+,33,male,Second Goth
+,33,female,Tamora
+,33,male,Third Goth
+,33,male,Titus Andronicus
+,33,male,Tribunes
+,33,male,Young Lucius
+,34,male,Achilles
+,34,male,Aeneas
+,34,male,Agamemnon
+,34,male,Ajax
+,34,male,Alexander
+,34,male,All
+,34,female,Andromache
+,34,male,Boy
+,34,male,Calchas
+,34,female,Cassandra
+,34,female,Cressida
+,34,male,Deiphobus
+,34,male,Diomedes
+,34,male,Hector
+,34,female,Helen
+,34,female,Helenus
+,34,male,Margarelon
+,34,male,Menelaus
+,34,male,Myrmidons
+,34,male,Nestor
+,34,male,Pandarus
+,34,male,Paris
+,34,male,Patroclus
+,34,male,Priam
+,34,male,Servant
+,34,male,Thersites
+,34,male,Troilus
+,34,male,Ulysses
+,35,male,Antonio
+,35,male,Captain
+,35,male,Clown
+,35,male,Curio
+,35,male,Duke Orsino
+,35,male,Fabian
+,35,male,First Officer
+,35,male,Malvolio
+,35,female,Maria
+,35,female,Olivia
+,35,male,Priest
+,35,male,Sebastian
+,35,male,Second Officer
+,35,male,Servant
+,35,male,Sir Andrew
+,35,male,Sir Toby Belch
+,35,male,Valentine
+,35,female,Viola
+,36,male,Antonio
+,36,male,Duke
+,36,male,Eglamour
+,36,male,First Outlaw
+,36,male,Host
+,36,female,Julia
+,36,male,Launce
+,36,female,Lucetta
+,36,male,Outlaws
+,36,male,Panthino
+,36,male,Proteus
+,36,male,Second Outlaw
+,36,female,Silvia
+,36,male,Speed
+,36,male,Third Outlaw
+,36,male,Thurio
+,36,male,Valentine
+,37,male,Antigonus
+,37,male,Archidamus
+,37,male,Autolycus
+,37,male,Camillo
+,37,male,Cleomenes
+,37,male,Clown
+,37,male,Dion
+,37,female,Dorcas
+,37,female,Emilia
+,37,male,First Gentleman
+,37,female,First Lady
+,37,male,First Lord
+,37,male,First Servant
+,37,male,Florizel
+,37,male,Gaoler
+,37,male,Gentleman
+,37,female,Hermione
+,37,male,Leontes
+,37,male,Lord
+,37,male,Lords
+,37,male,Mamillius
+,37,male,Mariner
+,37,female,Mopsa
+,37,male,Officer
+,37,female,Paulina
+,37,female,Perdita
+,37,male,Polixenes
+,37,male,Second Gentleman
+,37,female,Second Lady
+,37,male,Second Servant
+,37,male,Servant
+,37,male,Shepard
+,37,male,Shepherd
+,37,male,Third Gentleman
+,37,female,Time
